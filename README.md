@@ -1,12 +1,60 @@
-# React + Vite
+TempC – Aplicativo de Clima
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este é um projeto em React que utiliza a WeatherAPI
+para buscar e exibir informações meteorológicas em tempo real.
+O usuário pode pesquisar pelo nome de uma cidade, visualizar os dados atuais e ter o último local salvo automaticamente no LocalStorage.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Tecnologias Utilizadas
 
-## Expanding the ESLint configuration
+React
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+TailwindCSS
+
+Lucide-React
+ (ícones)
+
+Sonner
+ (notificações)
+
+WeatherAPI
+ (dados meteorológicos)
+
+
+
+ Instalação
+
+Clone o repositório:
+
+git clone https://github.com/seu-usuario/tempC.git
+cd tempC
+
+
+Instale as dependências:
+
+npm install
+
+Configuração da API
+
+Crie um arquivo .env na raiz do projeto e adicione sua chave da WeatherAPI:
+
+VITE_KEY_API=SUA_CHAVE_AQUI
+
+
+Você pode gerar sua chave gratuita em: WeatherAPI
+.
+
+Executando o Projeto
+npm run dev
+
+
+O projeto será iniciado em:
+ http://localhost:5173
+
+
+ Estrutura do Projeto
+src/
+├── App.jsx        # Componente principal
+├── Dados.jsx      # Componente para exibir informações do clima
+├── assets/        # Logo e imagens
+
